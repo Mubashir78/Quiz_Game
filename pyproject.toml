@@ -1,0 +1,13 @@
+[project]
+name = "quiz-game"
+version = "0.1.0"
+description = "A simple quiz game"
+requires-python = ">=3.10"
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
